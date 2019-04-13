@@ -1,1 +1,7 @@
-Welcome to the intoj wiki!
+欢迎来到 intoj-wiki!
+
+这份说明的目录应该在右侧, 您可以:
+
+- 找到本 oj 的安装方式
+
+如果您有什么问题, 可以通过发 issue 来投诉. 它应该在本页面的上方.
